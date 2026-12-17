@@ -64,7 +64,7 @@ spec:
         - name: lab-dev-db-demo-backup
           nfs:
             server: 192.168.122.215
-            path: /mdbs_backup1/lab-dev-db-demo
+            path: /vol/dbbackup_vol/lab-dev-db-demo
         - name: lab-dev-db-demo-extra
           nfs:
             server: 192.168.122.215
